@@ -1,5 +1,5 @@
 Welcome to the Tiny-AI-Apps wiki!
 
--[[Web Tracker]]
+- [[Web Tracker]]
 
 - [[Python Interview Assistant]]
