@@ -27,5 +27,5 @@ Here are the results on 8/25/2023
 - [replit_com.csv](https://github.com/dorait/Tiny-AI-Apps/files/12439474/replit_com.csv)
 
 ### References
-[Company Research](t.ly/Jf-hP)
-[Doiing Company Research - A Resource Guide](t.ly/GdhmD)
+- [Company Research](https://www.google.com/search?q=company+research)
+- [Doiing Company Research - A Resource Guide](https://guides.loc.gov/company-research/business-line)
