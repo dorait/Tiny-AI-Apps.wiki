@@ -28,3 +28,4 @@ Here are the results on 8/25/2023
 
 ### References
 [Company Research](t.ly/Jf-hP)
+[Doiing Company Research - A Resource Guide](t.ly/GdhmD)
