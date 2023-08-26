@@ -1,4 +1,6 @@
-[[ChangeLog]]
+- [[ChangeLog]]
+- [[LearnLog]]
+
 ## Prototype
 
 1. Research a company
