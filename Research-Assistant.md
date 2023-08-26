@@ -1,3 +1,4 @@
+[[ChangeLog]]
 ## Prototype
 
 1. Research a company
