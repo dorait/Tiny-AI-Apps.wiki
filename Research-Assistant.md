@@ -2,8 +2,8 @@
 - [[LearnLog]]
 
 ## Todo
-- Classify search results (first using unupervised learning and later perhaps using a regular classifier) after vectorizing them. 
-
+- Ashish - Classify search results (first using unupervised learning and later perhaps using a regular classifier) after vectorizing them.
+- Dorai - Build simple apps using Dash (https://dash.plotly.com/)
 
 ## Prototype
 
