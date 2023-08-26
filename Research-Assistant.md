@@ -1,6 +1,10 @@
 - [[ChangeLog]]
 - [[LearnLog]]
 
+## Todo
+- Classify search results (first using unupervised learning and later perhaps using a regular classifier) after vectorizing them. 
+
+
 ## Prototype
 
 1. Research a company
