@@ -1,0 +1,3 @@
+- Aug:25 - Started working on the documentation and a bit of psuedocode
+- Aug:25 - Learned how to use the Search Assistant API from Ashish. 
+- Aug: 25 - Regenerated the Google API key but waiting for clarification about my_cse_id
